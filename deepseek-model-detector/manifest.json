@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "DeepSeek Model Detector",
+  "version": "1.0.0",
+  "description": "Показывает активную модель DeepSeek (V3, V4, R1) и строку для переноса чата. Пугачев Антон.",
+  "author": "Пугачев Антон",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chat.deepseek.com/*",
+        "https://deepseek.com/*",
+        "https://*.deepseek.com/*"
+      ],
+      "js": [ "content.js" ],
+      "css": [ "content.css" ],
+      "run_at": "document_end"
+    }
+  ],
+  "permissions": [],
+  "host_permissions": [
+    "https://chat.deepseek.com/*",
+    "https://deepseek.com/*"
+  ]
+}

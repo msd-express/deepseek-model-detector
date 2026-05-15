@@ -1,0 +1,140 @@
+#model-detector-badge {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    user-select: none;
+}
+
+.md-container {
+    background: rgba(15, 23, 42, 0.92);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    padding: 12px 14px;
+    min-width: 240px;
+    max-width: 280px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+    transition: all 0.2s ease;
+}
+
+.md-badge-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 6px;
+}
+
+.md-icon {
+    font-size: 20px;
+    line-height: 1;
+}
+
+.md-model-name {
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 4px 14px;
+    border-radius: 14px;
+    letter-spacing: 0.3px;
+    flex: 1;
+    text-align: center;
+}
+
+.md-rescan-btn {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #e2e8f0;
+    padding: 4px 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 1;
+    transition: all 0.2s;
+}
+
+    .md-rescan-btn:hover {
+        background: rgba(255, 255, 255, 0.15);
+        border-color: rgba(255, 255, 255, 0.25);
+    }
+
+    .md-rescan-btn:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+
+.md-description {
+    color: #94a3b8;
+    font-size: 10px;
+    line-height: 1.3;
+    margin-bottom: 8px;
+    padding: 6px 8px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 6px;
+}
+
+.md-prompt-text {
+    padding: 8px 10px;
+    background: rgba(59, 130, 246, 0.1);
+    border: 1px dashed rgba(59, 130, 246, 0.25);
+    border-radius: 8px;
+    color: #94a3b8;
+    font-size: 11px;
+    line-height: 1.4;
+    user-select: all;
+    cursor: text;
+    word-break: break-all;
+    transition: background 0.2s, color 0.2s;
+}
+
+    .md-prompt-text:hover {
+        background: rgba(59, 130, 246, 0.18);
+        color: #e2e8f0;
+    }
+
+.md-footer {
+    text-align: right;
+    color: #64748b;
+    font-size: 8px;
+    margin-top: 6px;
+    font-style: italic;
+}
+
+@media (prefers-color-scheme: light) {
+    .md-container {
+        background: rgba(248, 250, 252, 0.92);
+        border-color: rgba(0, 0, 0, 0.08);
+    }
+
+    .md-description {
+        background: rgba(0, 0, 0, 0.02);
+        color: #64748b;
+    }
+
+    .md-prompt-text {
+        background: rgba(59, 130, 246, 0.05);
+        border-color: rgba(59, 130, 246, 0.15);
+        color: #64748b;
+    }
+
+        .md-prompt-text:hover {
+            background: rgba(59, 130, 246, 0.1);
+            color: #1e293b;
+        }
+
+    .md-footer {
+        color: #94a3b8;
+    }
+
+    .md-rescan-btn {
+        background: rgba(0, 0, 0, 0.04);
+        border-color: rgba(0, 0, 0, 0.1);
+        color: #1e293b;
+    }
+
+        .md-rescan-btn:hover {
+            background: rgba(0, 0, 0, 0.08);
+        }
+}
